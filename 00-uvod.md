@@ -39,7 +39,7 @@ Komentár je rozdelený do dvoch kapitol:
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je bez skracovania a elíps, vrátane odkazov na poznámky pod čiarou. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Ustanovenia nariadenia (EÚ) č. 608/2013 a iných predpisov sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je bez skracovania a elíps, vrátane odkazov na poznámky pod čiarou. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Ustanovenia nariadenia (EÚ) č. 608/2013 a iných predpisov sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne.
 
 ## Licencia
 

@@ -542,6 +542,11 @@ Tlačivá podľa písmen a) a b) sú povinné (§ 3 ods. 2, § 4 ods. 2) a ich j
 
 Prechodné ustanovenie zakotvuje zásadu, že konania začaté pred nadobudnutím účinnosti zákona (1. januára 2014, § 46) sa dokončia podľa doterajších predpisov, teda najmä podľa zákona č. 200/2004 Z. z., ktorý zrušil § 45. Ide o klasické pravidlo ochrany procesnej istoty účastníkov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžfk/11/2017](https://obcan.justice.sk/content/public/item/05ea344f-165e-4970-b78b-fce75b36039a) — 1. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžfk-11-2017.md)
+  > „Najvyšší súd je preto názoru, že žalovaný nemohol postupovať podľa § 10 zákona č. 486/2013 Z. z. a § 3 vyhlášky Ministerstva financií SR č. 490/2013, ktorou sa vykonávajú niektoré ustanovenia zákona č. 486/2013 Z. z., keďže podľa § 41 zákona č. 486/2013 Z. z. sa na konanie začaté pred nadobudnutím účinnosti tohto zákona použijú doterajšie predpisy.“
+
 ### § 42
 
 **Znenie predpisu:**

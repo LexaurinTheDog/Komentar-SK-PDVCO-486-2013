@@ -356,6 +356,11 @@ Odsek 2 vyžaduje spísanie záznamu o zničení, ktorý slúži ako dôkaz o na
 
 Zničenie podľa § 9 nie je sankciou ani rozhodnutím o porušení práva; ide o dôsledok súhlasných prejavov oboch strán. Preto nevylučuje súbežné prejednanie deliktu podľa § 22 a nasl. Náklady zničenia znáša držiteľ rozhodnutia (§ 10 ods. 1), ktorý ich môže vymáhať od držiteľa tovaru.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžfk/101/2017](https://www.nsud.sk/data/att/f67/521579.0b75b2.pdf) — 20. 8. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-101-2017.md)
+  > „Na splnenie podmienky na povolenie zničenia zaisteného tovaru podľa § 9 ods. 1 zák. č. 486/2013 Z.z. je potrebné pre colný úrad si zadovážiť nielen písomné vyhlásenie a písomný súhlas držiteľa rozhodnutia ale aj písomný súhlas držiteľa tovaru so zničením zaisteného tovaru.“
+
 ### § 10 — Náklady v súvislosti s prijatím opatrenia na domácom trhu
 
 **Znenie predpisu:**
